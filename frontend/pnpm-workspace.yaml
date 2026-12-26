@@ -1,6 +1,8 @@
 # pnpm 11+ reads settings (overrides, etc.) from here, not package.json's "pnpm" field.
 overrides:
-  # undici < 7.28.0 has advisories (TLS bypass, DoS, header injection, …). It's only
+  # undici < 7.30.1 has advisories (TLS bypass, DoS, header injection, …). It's only
   # a transitive dev dependency (jsdom -> vitest), but pin the patched line to keep
   # the Dependabot alerts closed.
-  undici: '^7.28.0'
+  undici: '^7.30.1'
+  # DoS in brace and pattern handling. Fixed only in the 11.x line.
+  minimatch@>=7.0.0 <11.0.8: '>=11.0.8 <12'
