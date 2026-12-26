@@ -1,3 +1,5 @@
+<img src="frontend/public/favicon.svg" alt="IPTV Play logo" width="96" height="96">
+
 # IPTV Play
 
 A self-hosted live-IPTV web player. A React 19 single-page app talks to a small
